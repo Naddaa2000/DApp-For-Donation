@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env.*.local
+
+# Build files
+/build/
+
+# Logs
+*.log
+
+# Dependency directories
+package-lock.json
+yarn.lock
+
+# Testing libraries
+/.pnp/
+.pnp.js
+
+# IDE settings
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+config.bat
